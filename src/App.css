@@ -1,0 +1,20 @@
+.App {
+  text-align: center;
+}
+
+.orange-box {
+  background-color: rgb(238, 181, 76);
+  padding: 20px;
+  border-radius: 10px;
+  width: 300px;
+}
+
+.orange-box ul {
+  list-style-type: none;
+  padding: 0;
+}
+
+.orange-box li {
+  margin-bottom: 10px;
+  color: rgb(0, 0, 0); 
+} 
